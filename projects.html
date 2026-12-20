@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;900&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/solarmobil-3d.css">
     <style>
         @font-face {
             font-family: 'Magneto'; /* Custom name for the font */
@@ -333,8 +334,8 @@
                     <h4 class="text-sm font-bold text-green-400 uppercase tracking-widest mb-2">Contact Us:</h4>
                      <p class="text-gray-400 text-base mb-1"> 
                           Team Manager<br>
-                          Varun Jayram<br>
-                          <a href="tel:+91 7208481971" class="hover:text-white">+91 7208481971</a>
+                          Dilprit Singh<br>
+                          <a href="tel:+919234606590" class="hover:text-white">+91 9234606590</a>
                      </p>
                     <p class="text-gray-400 text-base"> 
                         Email: <a href="mailto:team.solarmobil@gmail.com" class="hover:text-white">team.solarmobil@gmail.com</a>
@@ -491,8 +492,7 @@
             const sections = document.querySelectorAll('.zoom-in-section');
             const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-visible'); }); }, { threshold: 0.1 });
             sections.forEach(section => observer.observe(section));
-            const canvas = document.getElementById('background-canvas');
-            if(canvas) { const ctx = canvas.getContext('2d'); let width, height; const resizeCanvas = () => { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; }; const drawTrack = () => { ctx.clearRect(0, 0, width, height); ctx.strokeStyle = 'rgba(34, 197, 94, 0.5)'; ctx.lineWidth = 2; ctx.shadowColor = 'rgba(34, 197, 94, 1)'; ctx.shadowBlur = 10; ctx.beginPath(); ctx.moveTo(width * 0.1, height * 0.2); ctx.bezierCurveTo(width * 0.3, height * 0.4, width * 0.7, height * 0.1, width * 0.9, height * 0.3); ctx.stroke(); ctx.beginPath(); ctx.moveTo(width * 0.95, height * 0.8); ctx.bezierCurveTo(width * 0.8, height * 0.9, width * 0.4, height * 0.95, width * 0.1, height * 0.7); ctx.stroke(); }; window.addEventListener('resize', () => { resizeCanvas(); drawTrack(); }); resizeCanvas(); drawTrack(); }
+            // 3D WebGL background mounted automatically
 
             // --- Updated Video Hover Script ---
             const projectCards = document.querySelectorAll('.project-card');
@@ -587,6 +587,8 @@ S
             // --- End of Updated Script ---
         });
     </script>
+    <script src="assets/vendor/three.min.js" defer></script>
+    <script src="assets/three-scene.js" defer></script>
 </body>
 </html>
 

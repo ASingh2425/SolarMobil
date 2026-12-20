@@ -1,0 +1,326 @@
+/* SolarMobil — Thanor-Inspired 3D Solar-Aero Design System */
+
+:root {
+    --sm-bg: #070908;
+    --sm-surface: rgba(14, 19, 17, 0.72);
+    --sm-surface-hover: rgba(18, 27, 23, 0.86);
+    --sm-border: rgba(74, 222, 128, 0.16);
+    --sm-border-strong: rgba(74, 222, 128, 0.45);
+    --sm-accent: #4ade80;
+    --sm-accent-deep: #22c55e;
+}
+
+body {
+    background-color: var(--sm-bg) !important;
+}
+
+#three-webgl-canvas,
+#background-canvas {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    z-index: -3 !important;
+    opacity: 0.92 !important;
+    pointer-events: none !important;
+}
+
+/* Subtle atmospheric vignette so foreground typography stays crisp over WebGL */
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 50% 25%, rgba(34, 197, 94, 0.06) 0%, transparent 55%),
+        radial-gradient(circle at 50% 50%, transparent 45%, rgba(5, 7, 6, 0.78) 100%);
+}
+
+#background-pattern {
+    opacity: 0.055 !important;
+}
+
+/* Glassmorphic Header Enhancement */
+header#header {
+    border-bottom: 1px solid rgba(74, 222, 128, 0.12);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+/* Prevent navbar logo from shrinking/squishing on tablet & split-screen viewports */
+header#header nav {
+    gap: 1rem;
+}
+
+header#header nav > a:first-child {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+}
+
+header#header nav > a:first-child img {
+    height: 2.5rem;
+    width: auto !important;
+    max-width: none !important;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    header#header nav > a:first-child {
+        height: 2rem;
+    }
+    header#header nav > a:first-child img {
+        height: 2rem;
+    }
+    header#header nav > ul {
+        gap: 0.75rem;
+    }
+    header#header nav > ul > li {
+        margin-left: 0 !important;
+    }
+    header#header nav > ul > li > a,
+    header#header nav > ul > li > button {
+        font-size: 0.78rem;
+        white-space: nowrap;
+    }
+    header#header nav > ul > li:last-child > a {
+        padding: 0.4rem 0.85rem;
+    }
+}
+
+/* 3D Interactive Cards (Home, Subsystems, Projects, Team, Alumni) */
+.card,
+.team-card,
+.data-slab {
+    position: relative;
+    background: linear-gradient(155deg, rgba(20, 27, 23, 0.82), rgba(10, 13, 12, 0.78)) !important;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1px solid var(--sm-border) !important;
+    box-shadow:
+        0 18px 40px -12px rgba(0, 0, 0, 0.65),
+        inset 0 1px 0 rgba(255, 255, 255, 0.07) !important;
+    transform-style: preserve-3d;
+    will-change: transform;
+    transition:
+        transform 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+        border-color 0.3s ease,
+        box-shadow 0.35s ease,
+        background-color 0.3s ease !important;
+}
+
+/* Cursor-tracked emerald specular sheen */
+.card::before,
+.team-card::before,
+.data-slab::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 35%),
+        rgba(74, 222, 128, 0.16),
+        transparent 60%
+    );
+    z-index: 1;
+}
+
+.card:hover::before,
+.team-card:hover::before,
+.data-slab:hover::before {
+    opacity: 1;
+}
+
+.card:hover,
+.team-card:hover,
+.data-slab:hover {
+    border-color: var(--sm-border-strong) !important;
+    box-shadow:
+        0 24px 55px -12px rgba(0, 0, 0, 0.8),
+        0 0 32px rgba(34, 197, 94, 0.22),
+        inset 0 1px 0 rgba(74, 222, 128, 0.28) !important;
+}
+
+.team-card-content {
+    position: relative;
+    z-index: 2;
+}
+
+/* 3D Hero Stage Canvas Container (Team / Subsystems / Home accents) */
+.hero-3d-stage {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+/* Team 2026-27 Photo Placeholder (CSP-safe inline SVG + geometric 3D aesthetic) */
+.team-photo-placeholder {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 50% 38%, rgba(34, 197, 94, 0.16) 0%, rgba(12, 18, 15, 0.94) 68%),
+        linear-gradient(135deg, #0b110e 0%, #101915 100%);
+    border-bottom: 1px solid rgba(74, 222, 128, 0.14);
+}
+
+.team-photo-placeholder::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.28;
+    background-image:
+        linear-gradient(rgba(74, 222, 128, 0.18) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(74, 222, 128, 0.18) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(circle at center, black 35%, transparent 80%);
+    -webkit-mask-image: radial-gradient(circle at center, black 35%, transparent 80%);
+}
+
+.team-avatar-ring {
+    position: relative;
+    z-index: 2;
+    width: 108px;
+    height: 108px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 30% 30%, rgba(74, 222, 128, 0.22), rgba(10, 15, 13, 0.92));
+    border: 1.5px solid rgba(74, 222, 128, 0.48);
+    box-shadow:
+        0 0 28px rgba(34, 197, 94, 0.22),
+        inset 0 0 18px rgba(74, 222, 128, 0.12);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.team-card:hover .team-avatar-ring {
+    transform: translateZ(20px) scale(1.06);
+    box-shadow:
+        0 0 38px rgba(74, 222, 128, 0.38),
+        inset 0 0 22px rgba(74, 222, 128, 0.22);
+}
+
+.team-avatar-initials {
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 800;
+    font-size: 1.85rem;
+    letter-spacing: 0.06em;
+    color: #bbf7d0;
+    text-shadow: 0 0 16px rgba(74, 222, 128, 0.45);
+}
+
+.team-placeholder-tag {
+    position: relative;
+    z-index: 2;
+    margin-top: 0.9rem;
+    padding: 0.22rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(134, 239, 172, 0.78);
+    background: rgba(12, 20, 16, 0.75);
+    border: 1px solid rgba(74, 222, 128, 0.22);
+}
+
+/* Hierarchy Badges */
+.role-badge {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.role-badge--executive {
+    background: rgba(34, 197, 94, 0.18);
+    color: #4ade80;
+    border: 1px solid rgba(74, 222, 128, 0.45);
+}
+
+.role-badge--head {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.4);
+}
+
+.role-badge--senior {
+    background: rgba(56, 189, 248, 0.12);
+    color: #7dd3fc;
+    border: 1px solid rgba(125, 211, 252, 0.3);
+}
+
+.role-badge--junior {
+    background: rgba(255, 255, 255, 0.06);
+    color: #cbd5e1;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.hierarchy-sublabel {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin: 2.25rem 0 1.25rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #86efac;
+}
+
+.hierarchy-sublabel::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(74, 222, 128, 0.35), transparent);
+}
+
+/* Slider 3D Depth */
+.slider-track .slide {
+    border: 1px solid rgba(74, 222, 128, 0.16);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.65);
+}
+
+.slider-track .slide.is-active {
+    border-color: rgba(74, 222, 128, 0.45);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.75), 0 0 36px rgba(34, 197, 94, 0.16);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .team-card,
+    .data-slab,
+    .team-avatar-ring {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+/* Ensure dark-theme inputs/selects stay readable across all pages */
+select.filter-select,
+input.filter-input,
+select.form-select {
+    color: #f3f4f6;
+}
+
+select.filter-select option,
+select.form-select option {
+    background-color: #111815;
+    color: #f3f4f6;
+}

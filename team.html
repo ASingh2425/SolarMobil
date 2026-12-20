@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;900&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/solarmobil-3d.css">
     <style>
         @font-face {
             font-family: 'Magneto';
@@ -226,7 +227,7 @@
         </div>
     </header>
     <main>
-        <section class="hero-section pt-48 pb-32 text-center" 
+        <section class="hero-section relative overflow-hidden pt-48 pb-32 text-center" 
                  style="
                    background-image: 
                        radial-gradient(circle, rgba(26, 26, 26, 0.7) 0%, rgba(12, 12, 12, 0.9) 80%), 
@@ -234,8 +235,8 @@
                    background-size: cover;
                    background-position: center center;
                  ">
-
-        <div class="hero-content container mx-auto px-6">
+        <div class="hero-content relative z-10 container mx-auto px-6">
+            <p class="inline-block px-4 py-1.5 mb-5 text-xs font-bold tracking-[0.25em] uppercase text-green-300 bg-green-500/10 border border-green-400/30 rounded-full">Team 2026–27</p>
             <h1 class="text-5xl md:text-8xl font-bold uppercase tracking-tighter">
                 Our <span class="text-green-400">Team</span>
             </h1>
@@ -245,148 +246,227 @@
         </div>
         </section>
 
-        <!-- Leadership Section -->
+        <!-- Executive Board Section -->
         <section class="py-20 md:py-32">
             <div class="container mx-auto px-6">
-                <!-- MODIFIED: Changed text-left to text-center and added mx-auto -->
                 <div class="text-center max-w-3xl mb-12 zoom-in-section mx-auto">
-                    <p class="text-sm font-bold text-green-400 uppercase tracking-widest">LEADERSHIP</p>
+                    <p class="text-sm font-bold text-green-400 uppercase tracking-widest">EXECUTIVE BOARD</p>
                     <h2 class="text-3xl md:text-5xl font-bold text-white mt-4">Driving the Vision Forward</h2>
                 </div>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
                 <div class="flex flex-wrap justify-center gap-8 lg:w-3-col flex-card-wrapper">
-                    <!-- Team Card: Vikram Rajesh -->
+                    <!-- 1. Team Captain: Rishi Ray -->
                     <div class="team-card zoom-in-section">
-                        <img src="vikram.png" alt="Vikram Rajesh" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Vikram+R'">
+                        <img src="assets/team/rishi.jpg" alt="Rishi Ray" class="team-card-image" style="height: 280px; object-position: center 20%;">
                         <div class="team-card-content">
-                            <h3 class="font-bold text-white text-xl">Vikram Rajesh</h3>
-                            <p class="text-sm text-green-400 mt-1">Team Captain</p>
-                            <!--<div class="team-social-links">
-                                <a href="#" aria-label="LinkedIn"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19.5 2h-15A2.5 2.5 0 002 4.5v15A2.5 2.5 0 004.5 22h15a2.5 2.5 0 002.5-2.5v-15A2.5 2.5 0 0019.5 2zM8.5 18H5.5V9h3v9zm-1.5-10.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zM18.5 18h-3v-4.25c0-1.02-.02-2.32-1.41-2.32-1.41 0-1.63 1.1-1.63 2.24V18h-3V9h2.88v1.32h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V18z" clip-rule="evenodd" /></svg></a>
-                                <a href="#" aria-label="Twitter"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 7.184L18.901 1.153zm-1.65 19.54h2.6l-13.8-19.54H3.85l13.4 19.54z"/></svg></a>
-                                <a href="#" aria-label="Website"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg></a>
-                            </div>-->
+                            <h3 class="font-bold text-white text-xl">Rishi Ray</h3>
+                            <span class="role-badge role-badge--executive">Team Captain</span>
                         </div>
                     </div>
-                    <!-- Team Card: Varun Jayram -->
+                    <!-- 2. Vice Captain: Anvesha Singh -->
                     <div class="team-card zoom-in-section" style="transition-delay: 100ms;">
-                        <img src="varun.png" alt="Varun Jayram" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Varun+J'">
+                        <img src="assets/team/anvesha.jpg" alt="Anvesha Singh" class="team-card-image" style="height: 280px; object-position: center 20%;">
                         <div class="team-card-content">
-                            <h3 class="font-bold text-white text-xl">Varun Jayram</h3>
-                            <p class="text-sm text-green-400 mt-1">Team Manager</p>
-                            <!--<div class="team-social-links">
-                                <a href="#" aria-label="LinkedIn"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19.5 2h-15A2.5 2.5 0 002 4.5v15A2.5 2.5 0 004.5 22h15a2.5 2.5 0 002.5-2.5v-15A2.5 2.5 0 0019.5 2zM8.5 18H5.5V9h3v9zm-1.5-10.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zM18.5 18h-3v-4.25c0-1.02-.02-2.32-1.41-2.32-1.41 0-1.63 1.1-1.63 2.24V18h-3V9h2.88v1.32h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V18z" clip-rule="evenodd" /></svg></a>
-                                <a href="#" aria-label="Twitter"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 7.184L18.901 1.153zm-1.65 19.54h2.6l-13.8-19.54H3.85l13.4 19.54z"/></svg></a>
-                                <a href="#" aria-label="Website"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg></a>
-                            </div>-->
+                            <h3 class="font-bold text-white text-xl">Anvesha Singh</h3>
+                            <span class="role-badge role-badge--executive">Vice Captain</span>
                         </div>
                     </div>
-                    <!-- Team Card: Dhyaan Mane -->
+                    <!-- 3. Team Manager: Dilprit Singh -->
                     <div class="team-card zoom-in-section" style="transition-delay: 200ms;">
-                        <img src="dhyaan.png" alt="Dhyaan Mane" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Dhyaan+M'">
+                        <img src="assets/team/dilprit.jpg" alt="Dilprit Singh" class="team-card-image" style="height: 280px; object-position: center 20%;">
                         <div class="team-card-content">
-                            <h3 class="font-bold text-white text-xl">Dhyaan Mane</h3>
-                            <p class="text-sm text-green-400 mt-1">Team Vice Captain</p>
-                            <!--<div class="team-social-links">
-                                <a href="#" aria-label="LinkedIn"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M19.5 2h-15A2.5 2.5 0 002 4.5v15A2.5 2.5 0 004.5 22h15a2.5 2.5 0 002.5-2.5v-15A2.5 2.5 0 0019.5 2zM8.5 18H5.5V9h3v9zm-1.5-10.5a1.5 1.5 0 110-3 1.5 1.5 0 010 3zM18.5 18h-3v-4.25c0-1.02-.02-2.32-1.41-2.32-1.41 0-1.63 1.1-1.63 2.24V18h-3V9h2.88v1.32h.04c.4-.76 1.38-1.55 2.84-1.55 3.04 0 3.6 2 3.6 4.6V18z" clip-rule="evenodd" /></svg></a>
-                                <a href="#" aria-label="Twitter"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 7.184L18.901 1.153zm-1.65 19.54h2.6l-13.8-19.54H3.85l13.4 19.54z"/></svg></a>
-                                <a href="#" aria-label="Website"><svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg></a>
-                            </div>-->
+                            <h3 class="font-bold text-white text-xl">Dilprit Singh</h3>
+                            <span class="role-badge role-badge--executive">Team Manager</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        
-        <!-- Subsystems Section -->
+
+        <!-- Divisions & Subsystems Section (2026-27 Hierarchy) -->
         <section class="py-20 md:py-32 bg-black/20">
             <div class="container mx-auto px-6">
-                <!-- MODIFIED: Changed text-left to text-center and added mx-auto -->
-                <div class="text-center max-w-3xl mb-12 zoom-in-section mx-auto">
-                    <p class="text-sm font-bold text-green-400 uppercase tracking-widest">SUBSYSTEMS</p>
+                <div class="text-center max-w-3xl mb-14 zoom-in-section mx-auto">
+                    <p class="text-sm font-bold text-green-400 uppercase tracking-widest">DIVISIONS &amp; SUBSYSTEMS</p>
                     <h2 class="text-3xl md:text-5xl font-bold text-white mt-4">The Core of the Car</h2>
                 </div>
-                
-                <!-- Mechanical - Vehicle Dynamics -->
-                <h3 class="subsystem-heading zoom-in-section">Vehicle Dynamics</h3>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
-                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
-                    <div class="team-card zoom-in-section"><img src="bedant.png" alt="Bedant Panda" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Bedant+P'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Bedant Panda</h3><p class="text-sm text-green-400 mt-1">Vehicle Dynamics Head</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;"><img src="rishi.jpg" alt="Rishi Ray" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Rishi+R'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Rishi Ray</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 200ms;"><img src="sriram.jpg" alt="Shriram V" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Shriram+V'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Shriram V</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div><br>
-                    <div class="team-card zoom-in-section" style="transition-delay: 300ms;"><img src="mitul.jpg" alt="Mitul Tandon" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Mitul+T'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Mitul Tandon</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 400ms;"><img src="jahnavi.jpg" alt="Jahnavi Saraswat" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Jahnavi+S'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Jahnavi Saraswat</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                </div>
 
-                <!-- Mechanical - Structures & Aerodynamics -->
-                <h3 class="subsystem-heading zoom-in-section">Structures & Aerodynamics</h3>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
+                <!-- 1. Management -->
+                <h3 class="subsystem-heading zoom-in-section">Management</h3>
                 <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
-                    <div class="team-card zoom-in-section"><img src="nikhil.png" alt="Mangaluru Nikhil Krishna" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Nikhil+K'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Manguluru Nikhil Krishna</h3><p class="text-sm text-green-400 mt-1">Structures & Aero Head</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;"><img src="shruti.jpg" alt="Sruti Irukuvajjula" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Sruti+I'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Sruti Irukuvajjula</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 200ms;"><img src="akshat.jpg" alt="Akshat Himmatramka" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Akshat+H'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Akshat Himmatramka</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                </div>
-
-                 <!-- Electrical -->
-                <h3 class="subsystem-heading zoom-in-section">Electrical</h3>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
-                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
-                    <div class="team-card zoom-in-section"><img src="brandon.png" alt="Brandon Rich Khonglam" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Brandon+K'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Brandon Rich Khonglam</h3><p class="text-sm text-green-400 mt-1">Electrical Head</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;"><img src="priyanshu.jpg" alt="Priyanshu Singhal" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Priyanshu+S'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Priyanshu Singhal</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                </div>
-
-                <!-- Electronics -->
-                <h3 class="subsystem-heading zoom-in-section">Electronics</h3>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
-                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
-                    <div class="team-card zoom-in-section"><img src="pulkit.png" alt="Pulkit Kumar" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Pulkit+K'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Pulkit Kumar</h3><p class="text-sm text-green-400 mt-1">Electronics Head</p></div></div>
-                    <div class="team-card zoom-in-section"><img src="revathi.png" alt="Revathi S" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Revathi+S'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Revathi S</h3><p class="text-sm text-green-400 mt-1">Communication Systems Head</p></div></div>
-                    <div class="team-card zoom-in-section"><img src="sahil.png" alt="Sahil Kumar" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Sahil+K'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Sahil Kumar</h3><p class="text-sm text-green-400 mt-1">DAQ Head</p></div></div>
-                    <div class="team-card zoom-in-section"><img src="vibhav.png" alt="Vibhav Kashyap" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Vibhav+K'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Vibhav Kashyap</h3><p class="text-sm text-green-400 mt-1">Power Electronics Head</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;"><img src="milind.jpg" alt="Milind Chandrasekhar" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Milind+C'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Milind Chandrasekhar</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 200ms;"><img src="arvind.jpg" alt="Aravind Thungarakodi" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Aravind+T'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Aravind Thungarakodi</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                </div>
-
-                <!-- Strategy -->
-                <h3 class="subsystem-heading zoom-in-section">Strategy</h3>
-                <!-- --- MODIFICATION: Added flex-card-wrapper class --- -->
-                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
-                    <div class="team-card zoom-in-section"><img src="achuth.png" alt="Achuth S Menon" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Achuth+M'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Achuth S Menon</h3><p class="text-sm text-green-400 mt-1">Strategy Head</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;"><img src="anvesha.jpg" alt="Anvesha Singh" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Anvesha+S'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Anvesha Singh</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                    <div class="team-card zoom-in-section" style="transition-delay: 300ms;"><img src="chirags.jpg" alt="Chirag Santosh Kumar Mishra" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Chirag+M'"><div class="team-card-content"><h3 class="font-bold text-white text-xl">Chirag Santosh Kumar Mishra</h3><p class="text-sm text-green-400 mt-1">Team Member</p></div></div>
-                </div>
-
-                <!-- Research & Management (Side-by-Side) -->
-                <!-- This grid setup is correct for centering two groups -->
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-16 mb-16">
-                    
-                    <!-- Column 1: Research (Starts in 2nd column on LG) -->
-                    <div class="lg:col-start-2">
-                        <h3 class="subsystem-heading zoom-in-section">Research</h3>
-                        <!-- *** NOTE: No flex-card-wrapper here, so it uses max-width: 350px *** -->
-                        <div class="team-card zoom-in-section mx-auto"> <!-- Added mx-auto to center card on sm screens -->
-                            <img src="atreyi.png" alt="Atreyee Dey" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Atreyee+D'">
-                            <div class="team-card-content">
-                                <h3 class="font-bold text-white text-xl">Atreyee Dey</h3>
-                                <p class="text-sm text-green-400 mt-1">Research Head</p>
-                            </div>
-                        </div>
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/priyadharsan.jpg" alt="S R J Priyadharsan" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">S R J Priyadharsan</h3><span class="role-badge role-badge--head">Head of Management</span></div>
                     </div>
-
-                    <!-- Column 2: Management (Starts in 3rd column on LG) -->
-                    <div class="lg:col-start-3">
-                        <h3 class="subsystem-heading zoom-in-section">Management</h3>
-                        <!-- *** NOTE: No flex-card-wrapper here, so it uses max-width: 350px *** -->
-                        <div class="team-card zoom-in-section mx-auto"> <!-- Added mx-auto to center card on sm screens -->
-                            <img src="ansh.png" alt="Ansh Sukthankar" class="team-card-image" onerror="this.src='https://placehold.co/400x300/1a1a1a/22c55e?text=Ansh+S'">
-                            <div class="team-card-content">
-                                <h3 class="font-bold text-white text-xl">Ansh Sukhtankar</h3>
-                                <p class="text-sm text-green-400 mt-1">Management Head</p>
-                            </div>
-                        </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;">
+                        <img src="assets/team/deepti.jpg" alt="Deepti Prakash" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Deepti Prakash</h3><span class="role-badge role-badge--junior">Junior Management Member</span></div>
                     </div>
+                </div>
 
-                </div> <!-- End of Research/Management Wrapper -->
+                <!-- 2. Mechanical -->
+                <h3 class="subsystem-heading zoom-in-section">Mechanical</h3>
+
+                <div class="hierarchy-sublabel zoom-in-section">Subsystem Heads</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-10 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/shriram.jpg" alt="Shriram V" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Shriram V</h3><span class="role-badge role-badge--head">Vehicle Dynamics Head</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;">
+                        <img src="assets/team/dhwish.jpg" alt="Dhwish Sunit Madhani" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Dhwish Sunit Madhani</h3><span class="role-badge role-badge--head">Structures &amp; Aerodynamics Head</span></div>
+                    </div>
+                </div>
+
+                <div class="hierarchy-sublabel zoom-in-section">Senior Mechanical Members</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-10 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/sruti.jpg" alt="Sruti Irukuvajjula" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Sruti Irukuvajjula</h3><span class="role-badge role-badge--senior">Senior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 80ms;">
+                        <img src="assets/team/akshat.jpg" alt="Akshat Himmatramka" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Akshat Himmatramka</h3><span class="role-badge role-badge--senior">Senior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 160ms;">
+                        <img src="assets/team/mitul.jpg" alt="Mitul Tandon" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Mitul Tandon</h3><span class="role-badge role-badge--senior">Senior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 240ms;">
+                        <img src="assets/team/jahnavi.jpg" alt="Jahnavi Saraswat" class="team-card-image" style="height: 280px; object-position: center 25%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Jahnavi Saraswat</h3><span class="role-badge role-badge--senior">Senior Mechanical Member</span></div>
+                    </div>
+                </div>
+
+                <div class="hierarchy-sublabel zoom-in-section">Junior Mechanical Members</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/pranav.jpg" alt="Pranav G Atreya" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Pranav G Atreya</h3><span class="role-badge role-badge--junior">Junior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 80ms;">
+                        <img src="assets/team/mukund.jpg" alt="Mukund Lath" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Mukund Lath</h3><span class="role-badge role-badge--junior">Junior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 160ms;">
+                        <img src="assets/team/shriyans.jpg" alt="Shriyans Raj" class="team-card-image" style="height: 280px; object-position: center 25%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Shriyans Raj</h3><span class="role-badge role-badge--junior">Junior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 240ms;">
+                        <img src="assets/team/aadi.jpg" alt="Aadi Saraf" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Aadi Saraf</h3><span class="role-badge role-badge--junior">Junior Mechanical Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 320ms;">
+                        <img src="assets/team/shreehari.jpg" alt="Shreehari P N" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Shreehari P N</h3><span class="role-badge role-badge--junior">Junior Mechanical Member</span></div>
+                    </div>
+                </div>
+
+                <!-- 3. Research & Strategy -->
+                <h3 class="subsystem-heading zoom-in-section">Research &amp; Strategy</h3>
+
+                <div class="hierarchy-sublabel zoom-in-section">Division Head</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-10 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/chirag.jpg" alt="Chirag Santosh Kumar Mishra" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Chirag Santosh Kumar Mishra</h3><span class="role-badge role-badge--head">Research and Strategy Head</span></div>
+                    </div>
+                </div>
+
+                <div class="hierarchy-sublabel zoom-in-section">Junior Research &amp; Strategy Members</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-16 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/nilakshi.jpg" alt="Nilakshi Priya" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Nilakshi Priya</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 60ms;">
+                        <img src="assets/team/anuhya.jpg" alt="Anuhya Dhall" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Anuhya Dhall</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 120ms;">
+                        <img src="assets/team/tanvi_kapoor.jpg" alt="Tanvi Kapoor" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Tanvi Kapoor</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 180ms;">
+                        <img src="assets/team/labhya.jpg" alt="Labhya Gupta" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Labhya Gupta</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 240ms;">
+                        <img src="assets/team/hanshika.jpg" alt="Hanshika Choudhary" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Hanshika Choudhary</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 300ms;">
+                        <img src="assets/team/jahnvi.jpg" alt="Jahnvi Singh" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Jahnvi Singh</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 360ms;">
+                        <img src="assets/team/saumya.jpg" alt="Saumya Sinha" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Saumya Sinha</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 420ms;">
+                        <img src="assets/team/saksham.jpg" alt="Saksham Kanodia" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Saksham Kanodia</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 480ms;">
+                        <img src="assets/team/priyansh.jpg" alt="Priyansh Yadav" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Priyansh Yadav</h3><span class="role-badge role-badge--junior">Junior Research &amp; Strategy Member</span></div>
+                    </div>
+                </div>
+
+                <!-- 4. Electrical & Electronics -->
+                <h3 class="subsystem-heading zoom-in-section">Electrical &amp; Electronics</h3>
+
+                <div class="hierarchy-sublabel zoom-in-section">Division Head</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-10 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/aravind.jpg" alt="Aravind Thungarakodi" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Aravind Thungarakodi</h3><span class="role-badge role-badge--head">Head of Electrical &amp; Electronics</span></div>
+                    </div>
+                </div>
+
+                <div class="hierarchy-sublabel zoom-in-section">Senior Electrical &amp; Electronics Members</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-10 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/milind.jpg" alt="Milind Chandrasekhar" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Milind Chandrasekhar</h3><span class="role-badge role-badge--senior">Senior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 100ms;">
+                        <img src="assets/team/priyanshu.jpg" alt="Priyanshu Singhal" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Priyanshu Singhal</h3><span class="role-badge role-badge--senior">Senior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                </div>
+
+                <div class="hierarchy-sublabel zoom-in-section">Junior Electrical &amp; Electronics Members</div>
+                <div class="flex flex-wrap justify-center gap-8 mb-8 lg:w-4-col flex-card-wrapper">
+                    <div class="team-card zoom-in-section">
+                        <img src="assets/team/prapti.jpg" alt="Prapti Roy" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Prapti Roy</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 60ms;">
+                        <img src="assets/team/smriti.jpg" alt="Smriti Khuntia" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Smriti Khuntia</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 120ms;">
+                        <img src="assets/team/ruhan.jpg" alt="Ruhan Darshak Trivedi" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Ruhan Darshak Trivedi</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 180ms;">
+                        <img src="assets/team/smitha.jpg" alt="Smitha Mallya" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Smitha Mallya</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 240ms;">
+                        <img src="assets/team/tanvi_vinnakota.jpg" alt="Tanvi Vinnakota" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Tanvi Vinnakota</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 300ms;">
+                        <img src="assets/team/annamalai.jpg" alt="M Annamalai" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">M Annamalai</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                    <div class="team-card zoom-in-section" style="transition-delay: 360ms;">
+                        <img src="assets/team/keerthishree.jpg" alt="Keerthishree P" class="team-card-image" style="height: 280px; object-position: center 20%;">
+                        <div class="team-card-content"><h3 class="font-bold text-white text-xl">Keerthishree P</h3><span class="role-badge role-badge--junior">Junior Electrical &amp; Electronics Member</span></div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -451,8 +531,8 @@
                     <h4 class="text-sm font-bold text-green-400 uppercase tracking-widest mb-2">Contact Us:</h4>
                      <p class="text-gray-400 text-base mb-1"> 
                           Team Manager<br>
-                          Varun Jayram<br>
-                          <a href="tel:+91 7208481971" class="hover:text-white">+91 7208481971</a>
+                          Dilprit Singh<br>
+                          <a href="tel:+919234606590" class="hover:text-white">+91 9234606590</a>
                      </p>
                     <p class="text-gray-400 text-base"> 
                         Email: <a href="mailto:team.solarmobil@gmail.com" class="hover:text-white">team.solarmobil@gmail.com</a>
@@ -632,10 +712,12 @@
 
 
             const canvas = document.getElementById('background-canvas');
-            if(canvas) { const ctx = canvas.getContext('2d'); let width, height; const resizeCanvas = () => { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; }; const drawTrack = () => { ctx.clearRect(0, 0, width, height); ctx.strokeStyle = 'rgba(34, 197, 94, 0.5)'; ctx.lineWidth = 2; ctx.shadowColor = 'rgba(34, 197, 94, 1)'; ctx.shadowBlur = 10; ctx.beginPath(); ctx.moveTo(width * 0.1, height * 0.2); ctx.bezierCurveTo(width * 0.3, height * 0.4, width * 0.7, height * 0.1, width * 0.9, height * 0.3); ctx.stroke(); ctx.beginPath(); ctx.moveTo(width * 0.95, height * 0.8); ctx.bezierCurveTo(width * 0.8, height * 0.9, width * 0.4, height * 0.95, width * 0.1, height * 0.7); ctx.stroke(); }; window.addEventListener('resize', () => { resizeCanvas(); drawTrack(); }); resizeCanvas(); drawTrack(); }
+            // 3D WebGL background is mounted via assets/three-scene.js
         
         });
     </script>
+    <script src="assets/vendor/three.min.js" defer></script>
+    <script src="assets/three-scene.js" defer></script>
 </body>
 </html>
 
