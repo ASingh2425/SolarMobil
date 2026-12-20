@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;900&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/solarmobil-3d.css">
     <style>
         @font-face {
             font-family: 'Magneto'; /* Custom name for the font */
@@ -498,7 +499,7 @@
                     <div id="updates-track" class="slider-track relative w-full h-full rounded-2xl">
                         
                         <div class="slide is-active" data-slide-index="0">
-                            <img src="poster.jpeg" alt="HELIARK" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=HELIARK'">
+                            <img src="poster.jpeg" alt="Design of Solar Electric Vehicles '26" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=HELIARK'">
                             <div class="overlay"></div>
                             <div class="slide-content">
                                 <span class="text-sm font-bold text-green-400 uppercase tracking-widest">Events</span>
@@ -508,7 +509,7 @@
                             </div>
                         </div>
 
-                        <div class="slide is-active" data-slide-index="0">
+                        <div class="slide" data-slide-index="1">
                             <img src="heliark.jpeg" alt="HELIARK" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=HELIARK'">
                             <div class="overlay"></div>
                             <div class="slide-content">
@@ -520,7 +521,7 @@
                         </div>
 
                         
-                        <div class="slide" data-slide-index="1">
+                        <div class="slide" data-slide-index="2">
                             <img src="recruitment.jpg" alt="Team Recruitment" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=Team+Recruitment'">
                             <div class="overlay"></div>
                             <div class="slide-content">
@@ -532,7 +533,7 @@
                         </div>
 
                         
-                        <div class="slide" data-slide-index="2">
+                        <div class="slide" data-slide-index="3">
                             <img src="best.jpg" alt="New Sponsor" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=New+Sponsor'">
                             <div class="overlay"></div>
                             <div class="slide-content">
@@ -544,7 +545,7 @@
                         </div>
                         
                         
-                        <div class="slide" data-slide-index="3">
+                        <div class="slide" data-slide-index="4">
                             <img src="8.jpg" alt="ZENITH in action" class="slide-bg" onerror="this.onerror=null; this.src='https://placehold.co/1024x500/1a1a1a/e0e0e0?text=ZENITH+Gallery'">
                             <div class="overlay"></div>
                             <div class="slide-content">
@@ -571,15 +572,18 @@
                 
                 <div id="updates-nav" class="flex flex-wrap justify-center items-center gap-4 md:gap-8 mt-8"> 
                     <button class="update-nav-button is-active" data-slide-target="0">
-                        <span class="text-sm font-bold uppercase tracking-widest">HELIARK</span>
+                        <span class="text-sm font-bold uppercase tracking-widest">WORKSHOP '26</span>
                     </button>
                     <button class="update-nav-button" data-slide-target="1">
-                        <span class="text-sm font-bold uppercase tracking-widest">RECRUITING</span>
+                        <span class="text-sm font-bold uppercase tracking-widest">HELIARK</span>
                     </button>
                     <button class="update-nav-button" data-slide-target="2">
-                        <span class="text-sm font-bold uppercase tracking-widest">TEAM</span>
+                        <span class="text-sm font-bold uppercase tracking-widest">RECRUITING</span>
                     </button>
                     <button class="update-nav-button" data-slide-target="3">
+                        <span class="text-sm font-bold uppercase tracking-widest">TEAM</span>
+                    </button>
+                    <button class="update-nav-button" data-slide-target="4">
                         <span class="text-sm font-bold uppercase tracking-widest">GALLERY</span>
                     </button>
                 </div>
@@ -705,8 +709,8 @@
                     <h4 class="text-sm font-bold text-green-400 uppercase tracking-widest mb-2">Contact Us:</h4>
                      <p class="text-gray-400 text-base mb-1"> 
                           Team Manager<br>
-                          Varun Jayram<br>
-                          <a href="tel:+91 7208481971" class="hover:text-white">+91 7208481971</a>
+                          Dilprit Singh<br>
+                          <a href="tel:+919234606590" class="hover:text-white">+91 9234606590</a>
                      </p>
                     <p class="text-gray-400 text-base"> 
                         Email: <a href="mailto:team.solarmobil@gmail.com" class="hover:text-white">team.solarmobil@gmail.com</a>
@@ -965,31 +969,7 @@
             const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-visible'); }); }, { threshold: 0.1 });
             sections.forEach(section => observer.observe(section));
             
-            // --- Background Canvas ---
-            const canvas = document.getElementById('background-canvas');
-            if(canvas) { 
-                const ctx = canvas.getContext('2d'); 
-                let width, height; 
-                const resizeCanvas = () => { width = canvas.width = window.innerWidth; height = canvas.height = window.innerHeight; }; 
-                const drawTrack = () => { 
-                    ctx.clearRect(0, 0, width, height); 
-                    ctx.strokeStyle = 'rgba(34, 197, 94, 0.5)'; 
-                    ctx.lineWidth = 2; 
-                    ctx.shadowColor = 'rgba(34, 197, 94, 1)'; 
-                    ctx.shadowBlur = 10; 
-                    ctx.beginPath(); 
-                    ctx.moveTo(width * 0.1, height * 0.2); 
-                    ctx.bezierCurveTo(width * 0.3, height * 0.4, width * 0.7, height * 0.1, width * 0.9, height * 0.3); 
-                    ctx.stroke(); 
-                    ctx.beginPath(); 
-                    ctx.moveTo(width * 0.95, height * 0.8); 
-                    ctx.bezierCurveTo(width * 0.8, height * 0.9, width * 0.4, height * 0.95, width * 0.1, height * 0.7); 
-                    ctx.stroke(); 
-                }; 
-                window.addEventListener('resize', () => { resizeCanvas(); drawTrack(); }); 
-                resizeCanvas(); 
-                drawTrack(); 
-            }
+            // 3D WebGL background is mounted via assets/three-scene.js
 
             // --- Initialize Sliders ---
             setupSlider('updates-slider-container', 'updates-track', 'prev-update', 'next-update', 'updates-nav');
@@ -997,6 +977,8 @@
             // --- END Initialize Sliders ---
         });
     </script>
+    <script src="assets/vendor/three.min.js" defer></script>
+    <script src="assets/three-scene.js" defer></script>
     <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
